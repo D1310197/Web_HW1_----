@@ -25,6 +25,12 @@ body {
     display: inline-block;
 }
 
+.countdown-area {
+    margin-bottom: 20px;
+    color: #8c8c8c;
+    font-size: 1.1rem;
+}
+
 #timer {
     color: #e50914;
     font-weight: bold;
@@ -51,12 +57,4 @@ button:disabled {
     margin-top: 10px;
     height: 20px;
     color: #e50914;
-}
-
-
-kbd {
-    background-color: #333;
-    padding: 2px 6px;
-    border-radius: 3px;
-    font-family: monospace;
 }
